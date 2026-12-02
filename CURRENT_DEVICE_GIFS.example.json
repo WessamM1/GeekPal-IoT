@@ -1,0 +1,9 @@
+{
+  "idle": "/image/REPLACE_idle.gif",
+  "think": "/image/REPLACE_think.gif",
+  "happy": "/image/REPLACE_happy.gif",
+  "game": "/image/REPLACE_game.gif",
+  "celebrate": "/image/REPLACE_celebrate.gif",
+  "alert": "/image/REPLACE_alert.gif",
+  "sleep": "/image/REPLACE_sleep.gif"
+}

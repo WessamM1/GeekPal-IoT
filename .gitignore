@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+config.json
+confirmed_uploads.json
+CURRENT_DEVICE_GIFS.json
+v8_uploaded_gifs.json
+
+# Backups
+*.backup_*.json
+*.before_*.json
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Runtime state
+command.txt
+*.tmp
+.pytest_cache/
